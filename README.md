@@ -26,3 +26,11 @@ This repository contains the Phase 1 implementation of the CS453 Individual AI P
 * **Supplied Data:** The map data, the `make_variant` helper and the `HEURISTICS` tables come from the CS453 two-week project workbook and were used unchanged.
 * **Adapted Code:** No course starter code was adapted. The simulator, DFS and A* were written for this task from my own algorithmic design and logic, with AI help as disclosed below.
 * **AI Disclosure:** Claude and ChatGPT were used to translate instructions, organize thoughts, refine English explanations, and generate initial code snippets from my design ideas. All logic and outputs were verified by me.
+
+## Phase 2
+- `project.ipynb`: Phase 1
+- `phase2_data.ipynb`: Phase 2 (data preparation)
+
+Run: open `phase2_data.ipynb` in Colab, then Runtime > Restart session and run all.
+No CSV upload is needed (the data is embedded in the notebook).
+
