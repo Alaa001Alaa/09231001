@@ -34,3 +34,7 @@ This repository contains the Phase 1 implementation of the CS453 Individual AI P
 Run: open `phase2_data.ipynb` in Colab, then Runtime > Restart session and run all.
 No CSV upload is needed (the data is embedded in the notebook).
 
+## Phase 3
+- `phase3_classifier.ipynb`: mission delay predictor
+Run: open it in Colab, then Runtime > Restart session and run all.
+No CSV upload is needed (the data is embedded).
